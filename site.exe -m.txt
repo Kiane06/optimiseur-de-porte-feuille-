@@ -1,0 +1,13 @@
+lancer le site:
+C:/Users/lachk/miniconda3/python.exe -m streamlit run app/main.py
+
+installation des librairies:
+C:/Users/lachk/miniconda3/python.exe -m pip install -r requirements.txt
+
+Tickers:
+AAPL, MSFT, GOOGL, AMZN, NVDA
+TSLA, JPM, JNJ, GLD, NFLX
+AAPL, JPM, PG, XOM, JNJ
+NVDA, TSLA, AMZN, NFLX, META
+GLD, TLT, SPY, SH, USO  cor forte
+VTI, VEA, VWO, GLD, TLT
